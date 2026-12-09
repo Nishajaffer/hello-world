@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Page</title>
+    <style>
+        body { margin: 0; font-family: system-ui, sans-serif; color: #222; background: #f7f7f9; }
+        header { background: #2c3e50; color: #fff; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: #fff; margin-left: 1rem; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        main { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+        .card { background: #fff; border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+        button { background: #2c3e50; color: #fff; border: none; padding: .6rem 1.2rem; border-radius: 4px; cursor: pointer; }
+        footer { text-align: center; padding: 1rem; color: #777; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Page</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="card" id="about">
+            <h2>Welcome</h2>
+            <p>This is a simple page with a header, some content, and a footer.</p>
+            <button onclick="alert('Hello!')">Click me</button>
+        </section>
+        <section class="card" id="contact">
+            <h2>Contact</h2>
+            <p>Email: hello@example.com</p>
+        </section>
+    </main>
+    <footer>&copy; 2026 My Page</footer>
+</body>
+</html>
